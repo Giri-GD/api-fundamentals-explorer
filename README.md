@@ -25,9 +25,9 @@ Streamlit Dashboard
 Python API Client Layer
  ↓
 External APIs
-  ├ OpenWeatherMap
-  ├ GitHub API
-  └ RestCountries API
+   i) OpenWeatherMap
+   ii) GitHub API
+   iii) RestCountries API
 
 ## APIs Used
 
